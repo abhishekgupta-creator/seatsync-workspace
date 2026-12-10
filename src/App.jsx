@@ -724,7 +724,7 @@ function SettingsPage({ connectionMode }) {
             <strong>Vercel</strong>
             <p>Production hosting and deployment</p>
           </div>
-          <span className="connection-pending">Deployment pending</span>
+          <span className="connection-live">Deployed</span>
         </div>
       </section>
 
