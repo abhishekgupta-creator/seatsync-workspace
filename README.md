@@ -93,16 +93,20 @@ npm run dev
 ```bash
 npm run build
 ```
+## Application Screenshots
 
-## Screenshots
+### 1. Dashboard
+![SeatSync Dashboard](public/screenshots/dashboard.png)
 
-Add application screenshots here:
+### 2. Seating Plan
+![Seating Plan](public/screenshots/seating-plan.png)
 
-1. Workspace Dashboard
-2. Seating Plan
-3. Employee Directory
-4. AI Assistant
-5. Workspace Settings
+### 3. Employee Management
+![Employee Management](public/screenshots/employees.png)
+
+### 4. AI Assistant
+![AI Assistant](public/screenshots/ai-assistant.png)
+
 
 ## Deployment
 
